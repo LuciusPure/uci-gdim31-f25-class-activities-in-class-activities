@@ -83,7 +83,9 @@ W8
 
 
 W9
-https://docs.google.com/document/d/1nf-WykBj3SQlwVV4eMy5dAI3arJM2wRs22uJSYtblNM/edit?tab=t.0
+https://docs.google.com/document/d/1nf-WykBj3SQlwVV4eMy5dAI3arJM2wRs22uJSYtblNM/edit?tab=t.0 (if you want to see my own drawn more closely)
+
+https://docs.google.com/drawings/d/1-2IHIaQdiXLRiDRT_hTV2GmxWNk5YMZFsmzGb04frVw/edit?usp=sharing
 
 Organized and find out what code I need to reach my goal 
 
