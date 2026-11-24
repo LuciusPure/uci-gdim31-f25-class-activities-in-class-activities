@@ -82,7 +82,12 @@ W8
 
 
 
+W9
+https://docs.google.com/document/d/1nf-WykBj3SQlwVV4eMy5dAI3arJM2wRs22uJSYtblNM/edit?tab=t.0
 
+Organized and find out what code I need to reach my goal 
+
+create a new project and working on some part of the 3d terrain 
 
 * Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727
 * Low-poly environment: https://assetstore.unity.com/packages/3d/environments/landscapes/low-poly-simple-nature-pack-162153
