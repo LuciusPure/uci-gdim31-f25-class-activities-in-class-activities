@@ -91,6 +91,15 @@ Organized and find out what code I need to reach my goal
 
 create a new project and working on some part of the 3d terrain 
 
+
+W10
+https://docs.google.com/drawings/d/1-2IHIaQdiXLRiDRT_hTV2GmxWNk5YMZFsmzGb04frVw/edit
+
+each items carry rarity, katamari collect them and transform them into score through formula, finally push them to three tmptext on canvas, removeitem rarity does the same in reverse, it make endgame computes common and uncommon and finlly write it to finalscoretext
+
+In class:
+finish the rarity breakdown drawing and cheak every collectable prefab instance has the correct _rarity, and verified the game over total matches what I have acturally collected.
+
 * Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727
 * Low-poly environment: https://assetstore.unity.com/packages/3d/environments/landscapes/low-poly-simple-nature-pack-162153
 
